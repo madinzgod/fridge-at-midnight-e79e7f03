@@ -1,9 +1,9 @@
 import os
 
 LINE = (
-    "I open the fridge at midnight for water and find the cake slice "
-    "awake, the milk pretending not to listen, and me somehow the "
-    "third wheel in my own kitchen."
+    "I open the fridge at midnight for water, but the cake slice is "
+    "awake drafting 'you up?', the milk pretends not to listen, and "
+    "I'm somehow the third wheel in my own kitchen."
 )
 
 
