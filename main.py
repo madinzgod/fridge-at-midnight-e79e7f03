@@ -1,9 +1,9 @@
 import os
 
 LINE = (
-    "Opening the fridge at midnight is visiting relatives: the good "
-    "stuff hides, the mystery casserole demands a hug, and I leave "
-    "carrying something I never asked for."
+    "I open the fridge at midnight for water and get ambushed by a "
+    "slice of birthday cake that has been drafting its 'you up?' "
+    "text since Tuesday."
 )
 
 
