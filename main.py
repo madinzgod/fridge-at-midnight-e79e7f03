@@ -1,9 +1,9 @@
 import os
 
 LINE = (
-    "At midnight I open the fridge for water and stay for a full "
-    "performance review from the leftovers, who have been quietly "
-    "documenting every choice."
+    "Opening the fridge at midnight is visiting relatives: the good "
+    "stuff hides, the mystery casserole demands a hug, and I leave "
+    "carrying something I never asked for."
 )
 
 
