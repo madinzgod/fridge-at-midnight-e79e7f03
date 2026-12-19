@@ -1,9 +1,9 @@
 import os
 
 LINE = (
-    "I open the fridge at midnight for water and end up in a custody "
-    "hearing over a yogurt that expired during a previous "
-    "administration."
+    "At midnight I open the fridge for water and stay for a full "
+    "performance review from the leftovers, who have apparently been "
+    "documenting my choices."
 )
 
 
