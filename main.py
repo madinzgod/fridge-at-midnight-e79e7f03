@@ -1,9 +1,9 @@
 import os
 
 LINE = (
-    "At midnight the fridge light comes on like an interrogation lamp, "
-    "and I confess to a slice of cheese I had not even decided to eat "
-    "yet."
+    "I open the fridge at midnight for water and end up in a custody "
+    "hearing over a yogurt that expired during a previous "
+    "administration."
 )
 
 
